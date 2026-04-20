@@ -1,13 +1,17 @@
 
 
 **Creado por**: Isabella Campuzano Osorio
+
 En este repositorio encontrarás un tutorial introductorio a Python aplicado al análisis económico, pensado para quienes desean aprender desde cero los conceptos fundamentales del lenguaje y su uso en contextos reales.
 
+
 A lo largo del tutorial se explican de forma clara y práctica temas básicos como variables, estructuras de control, funciones y manejo de datos, utilizando ejemplos económicos como el cálculo del PIB, la inflación, la balanza comercial y la elasticidad de la demanda.
+
 
 El objetivo es ofrecer una guía sencilla pero aplicada, que permita comprender la lógica de la programación en Python y su utilidad en el análisis económico. Además, el contenido incluye ejemplos prácticos y explicaciones paso a paso para facilitar el aprendizaje y permitir avanzar de manera progresiva.
 
 ---
+
 
 # Contenido
 
